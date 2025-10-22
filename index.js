@@ -103,7 +103,7 @@
         }
        
         encontrar()
-    // #endregionconst elemento8 = 5;
+    // #endregion;
 
 
     // #region 9. Buscar el índice de un elemento
@@ -128,7 +128,7 @@
                 return array10; 
         }
         console.log(remplazarElemento(array10, 3, 100));
-    // #endregionconst nuevoValor10 = 99;
+    // #endregion;
 
 
     // #region 11. Sumar todos los elementos del array
@@ -152,7 +152,7 @@
         }
     console.log(multiplicarElementos(array12, 3))    
     
-    // #endregionconst multiplicador12 = 3;
+    // #endregion;
 
 
     // #region 13. Filtrar números mayores a un valor
@@ -165,7 +165,7 @@
 
     console.log(filtrarNum(array13, 9))    
     
-    // #endregionconst valor13 = 8;
+    // #endregion;
 
 
     // #region 14. Verificar si todos los elementos son mayores a un número
@@ -178,7 +178,7 @@
     console.log(verificarSiMayores(array14, 8));
     console.log(verificarSiMayores(array14, 80))    
     
-    // #endregionconst minimo14 = 20;
+    // #endregion;
   
 
     // #region 15. Obtener el primer elemento que cumple una condición
@@ -190,7 +190,7 @@
         }
     console.log(primerValor(array15, 5))    
     
-    // #endregionconst condicion15 = 5;
+    // #endregion;
 
 
     // #region 16. Imprimir cada elemento del array
